@@ -11,7 +11,7 @@ void path_free(Path *p) {
     p->cost = 0.0;
 }
 
-/* Walks the parent array back from dst to src and fills out->nodes. */
+// Walks the parent array back from dst to src and fills out->nodes. 
 static void build_path(const int *parent, int src, int dst, Path *out) {
     int len = 1;
     for (int x = dst; x != src; x = parent[x]) len++;
@@ -97,9 +97,11 @@ bool dfs_path(const Graph *g, int src, int dst, Path *out) {
     return found;
 }
 
-/* Dijkstra with a binary min-heap and lazy deletion.
- * banned_node[v]   : v may not be entered at all.
- * banned_target[v]: the edge src -> v is forbidden (used by Yen's algorithm). */
+/*
+   Dijkstra with a binary min-heap and lazy deletion.
+   banned_node[v]   : v may not be entered at all.
+   banned_target[v]: the edge src -> v is forbidden (used by Yen's algorithm). 
+ */
 bool dijkstra_path(const Graph *g, int src, int dst, Metric m,
                    const bool *banned_node, const bool *banned_target, Path *out) {
     int n = g->loc_count;

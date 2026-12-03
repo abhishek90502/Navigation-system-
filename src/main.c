@@ -261,11 +261,11 @@ static void cmd_load(void) {
 }
 
 static void print_menu(void) {
-    printf("\n=== Navigation System (C) ===\n");
+    printf("\n Google map like Navigation System (C) \n");
     printf(" 1) Show map\n");
     printf(" 2) Add location\n");
     printf(" 3) Add road\n");
-    printf(" 4) Shortest route (Dijkstra)\n");
+    printf(" 4) Shortest route (Using Dijkstra Algorithm)\n");
     printf(" 5) Fewest-hops route (BFS)\n");
     printf(" 6) Any route (DFS)\n");
     printf(" 7) Alternative routes (Yen's k-shortest)\n");

@@ -91,9 +91,10 @@ double road_cost(const Road *r, Metric m) {
     return m == METRIC_DISTANCE ? r->distance_km : r->time_min;
 }
 
-/* ---------- persistence: tab-separated text ----------
- *   L <id> <name>
- *   R <idA> <idB> <km> <min> <two_way> <closed> <name>
+/*  
+    persistence: tab-separated text
+    L <id> <name>
+    R <idA> <idB> <km> <min> <two_way> <closed> <name>
  */
 bool graph_save(const Graph *g, const char *path) {
     FILE *f = fopen(path, "w");
@@ -109,7 +110,7 @@ bool graph_save(const Graph *g, const char *path) {
     return fclose(f) == 0;
 }
 
-/* Splits s in place on tabs; empty fields are preserved. */
+// Splits s in place on tabs; empty fields are preserved. 
 static int split_tabs(char *s, char **out, int max) {
     int n = 0;
     out[n++] = s;

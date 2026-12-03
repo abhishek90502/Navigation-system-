@@ -6,9 +6,9 @@
 #include "graph.h"
 
 typedef struct {
-    int    *nodes;  /* location indices, src first, dst last */
+    int    *nodes;  /* - location indices, src first, dst last */
     int     len;
-    double  cost;   /* in the chosen metric (hops for BFS/DFS) */
+    double  cost;   /* - in the chosen metric (hops for BFS/DFS) */
 } Path;
 
 void   path_free(Path *p);

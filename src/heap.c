@@ -33,7 +33,9 @@ void heap_push(MinHeap *h, double key, long seq, int value) {
     }
     int i = h->size++;
     h->items[i] = (HeapItem){key, seq, value};
-    while (i > 0) {                       /* sift up */
+   
+   /* sift up */
+    while (i > 0) {                       
         int parent = (i - 1) / 2;
         if (!less(h->items[i], h->items[parent])) break;
         swap_items(&h->items[i], &h->items[parent]);
@@ -45,7 +47,9 @@ HeapItem heap_pop(MinHeap *h) {
     HeapItem top = h->items[0];
     h->items[0] = h->items[--h->size];
     int i = 0;
-    for (;;) {                            /* sift down */
+
+    /* sift down */
+    for (;;) {                            
         int l = 2 * i + 1, r = l + 1, s = i;
         if (l < h->size && less(h->items[l], h->items[s])) s = l;
         if (r < h->size && less(h->items[r], h->items[s])) s = r;

@@ -1,0 +1,21 @@
+L	A	Central Station
+L	B	Market Square
+L	C	Library
+L	D	Hospital
+L	E	Stadium
+L	F	Airport
+L	G	University
+L	H	Harbor
+R	A	B	2.000000	2.400000	1	0	Main St
+R	A	C	4.500000	5.400000	1	0	Park Ave
+R	B	C	1.000000	1.200000	1	0	Oak Rd
+R	B	D	3.000000	3.600000	1	0	Elm St
+R	C	E	2.500000	3.000000	1	0	River Rd
+R	D	E	1.500000	1.800000	1	0	Hill Rd
+R	D	G	2.000000	2.400000	1	0	Ring Rd
+R	C	G	3.500000	4.200000	1	0	Bridge Ave
+R	E	F	6.000000	4.000000	1	0	Highway 9
+R	G	F	5.000000	6.000000	1	0	Airport Rd
+R	E	H	4.000000	4.800000	1	0	Harbor Way
+R	G	H	2.500000	3.000000	1	0	Dock St
+R	B	G	6.000000	15.000000	1	0	

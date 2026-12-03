@@ -15,12 +15,13 @@ typedef struct {
 } Location;
 
 typedef struct {
-    int    a, b;          /* location indices                 */
+    // location indices
+    int    a, b;          
     double distance_km;
     double time_min;
     char   name[NAME_LEN];
     bool   closed;
-    bool   two_way;       /* two-way roads are stored in both adjacency lists */
+    bool   two_way; // two-way roads are stored in both adjacency lists 
 } Road;
 
 typedef struct {
@@ -42,11 +43,11 @@ typedef struct {
 
 void   graph_init(Graph *g);
 void   graph_free(Graph *g);
-int    graph_find(const Graph *g, const char *id);                 /* -1 if missing */
-int    graph_add_location(Graph *g, const char *id, const char *name); /* index or -1 */
-int    graph_find_road(const Graph *g, int a, int b);              /* road index or -1 */
+int    graph_find(const Graph *g, const char *id);                 // -1 if missing 
+int    graph_add_location(Graph *g, const char *id, const char *name); // index or -1 
+int    graph_find_road(const Graph *g, int a, int b);              // road index or -1
 int    graph_add_road(Graph *g, int a, int b, double distance_km, double time_min,
-                      const char *name, bool two_way);             /* index or -1 */
+                      const char *name, bool two_way);             // index or -1 
 bool   graph_set_closed(Graph *g, int a, int b, bool closed);
 double road_cost(const Road *r, Metric m);
 bool   graph_save(const Graph *g, const char *path);

@@ -12,7 +12,6 @@ tests/test_navigation: tests/test_navigation.c $(SRC)
 
 test: tests/test_navigation
 	./tests/test_navigation
-
 clean:
 	rm -f navmap tests/test_navigation
 
